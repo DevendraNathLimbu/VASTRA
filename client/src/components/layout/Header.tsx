@@ -13,6 +13,7 @@ import {
 import { Link } from "react-router-dom";
 import { useTheme } from "../context/ThemeContext";
 import Wishlist from "../../pages/Wishlist";
+import ProfileButton from "./ProfileButton";
 
 const navLinks = [
   { label: "Home", to: "/" },
@@ -153,13 +154,7 @@ export default function Header() {
             </span>
           </Link>
 
-          <Link
-            to="/profile"
-            aria-label="Your profile"
-            className={iconButton}
-          >
-            <UserRound size={21} strokeWidth={1.5} />
-          </Link>
+          <ProfileButton className={iconButton} />
 
           {/* Mobile menu toggle */}
           <button
